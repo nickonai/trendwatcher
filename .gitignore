@@ -1,0 +1,9 @@
+# Личные файлы того, кто работает в папке: в GitHub не попадают
+/biznes.md
+/idei.csv
+/poiski/
+
+*apify-key*
+.env
+__pycache__/
+.DS_Store
